@@ -32,7 +32,7 @@ class Magazine
     public Magazine(){}
     public Magazine(string _name, DateTime _yearFoundation, string _description, string _phone, string _email)
     {
-        randID();
+        RandID();
         name = _name;
         yearFoundation = _yearFoundation;
         Description = _description;
@@ -40,7 +40,7 @@ class Magazine
         Email = _email;
     }
 
-    public void randID()
+    public void RandID()
     {
         Random rnd = new Random();
         id = rnd.Next(1000, 9999);
@@ -49,13 +49,13 @@ class Magazine
     {
         get { return id; }
     }
-    public string Name()
+    public string Name
     {
-        return name;
+        get { return name; }
     }
-    public DateTime YearFoundation()
+    public DateTime YearFoundation
     {
-        return yearFoundation;
+        get{ return yearFoundation; }
     }
     public string Description
     {
@@ -98,7 +98,7 @@ class Magazine
     }
     public void InputUser()
     {
-        randID();
+        RandID();
         
         Console.Write("Введіть назву журналу: ");
         name = Console.ReadLine();
@@ -108,13 +108,13 @@ class Magazine
         yearFoundation = new DateTime(year, 1, 1);
         
         Console.Write("Введіть опис журналу: ");
-        description = Console.ReadLine();
+        Description = Console.ReadLine();
         
         Console.Write("Введіть номер телефону: ");
-        phone = Console.ReadLine();
+        Phone = Console.ReadLine();
         
         Console.Write("Введіть Email: ");
-        email = Console.ReadLine();
+        Email = Console.ReadLine();
     }
     public override string ToString()
     {
